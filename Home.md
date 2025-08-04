@@ -74,7 +74,7 @@
 
 | 📄 페이지명 | 📌 설명 |
 |-------------|--------|
-| [**📅 Sprint**](링크_삽입) | 주차별 목표 및 진행 계획 |
+| [**📅 Sprint**](https://github.com/FRONTENDBOOTCAMP-14th/NETFLEX/wiki/Team-Sprint) | 주차별 목표 및 진행 계획 |
 | [**🧾 Convention**](https://github.com/FRONTENDBOOTCAMP-14th/NETFLEX/wiki/Team-Convention) | 코딩 컨벤션 및 개발 규칙 정리 |
 | [**📁 Folder Structure**](https://github.com/FRONTENDBOOTCAMP-14th/NETFLEX/wiki/Project-Structure) | 프로젝트 파일 구조 및 폴더 규칙 |
 | [**📝 Meeting**](링크_삽입) | 회의록 및 결정사항 기록 |
